@@ -8,6 +8,8 @@ I currently work as a **Generative AI Intern at MindMatrixED**, where I contribu
 
 I enjoy analyzing problems, learning new technologies, and turning ideas into useful software.
 
+✍️ **I write about what I build and how it breaks at [zainsit.github.io](https://zainsit.github.io).**
+
 ---
 
 ## 🚀 About Me
