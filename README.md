@@ -1,145 +1,83 @@
 # Hi, I'm Mohammad Zain 👋
 
-### Software Developer | GenAI Intern | Python Enthusiast
+### Software Engineer at Inspired Technology · Backend, Full-Stack & AI
 
-I’m a Computer Science Engineering student and software developer interested in building practical applications with Python, Generative AI, backend technologies, and mobile development.
-
-I currently work as a **Generative AI Intern at MindMatrixED**, where I contribute to integrating LLM capabilities into Kotlin applications, supporting feature development, testing, documentation, and debugging.
-
-I enjoy analyzing problems, learning new technologies, and turning ideas into useful software.
+I like the part of the job where something doesn't add up and you have to find out why. Most of my work lives in the gap between **"it works"** and **"it works reliably"**: AI systems that need checking, backend work that can't be "mostly right", and bugs that only show up for real users.
 
 ✍️ **I write about what I build and how it breaks at [zainsit.github.io](https://zainsit.github.io).**
 
 ---
 
-## 🚀 About Me
+## 🔨 What I'm building
 
-- 💼 Currently working as a **GenAI Intern at MindMatrixED**.
-- 🐍 Strongest programming language: **Python**.
-- 🤖 Interested in **Generative AI, LLMs, AI agents, and prompt engineering**.
-- 📱 Exploring Android development using **Kotlin and Jetpack Compose**.
-- ⚙️ Building backend applications with **Django, REST APIs, PostgreSQL, and Node.js**.
-- 📊 Interested in data analysis, predictive modeling, and intelligent applications.
-- 🧠 Regularly improving my skills in data structures, algorithms, SQL, and system development.
-- 🌱 Currently learning more about backend engineering, cloud technologies, MLOps, and AI application development.
-- 🤝 Open to collaborating on software, AI, backend, and student-focused projects.
+### 🤝 [Buzz](https://github.com/ZAINSIT/Buzz) · *in progress*
+My passion project: a social and collaboration platform that helps students connect, talk, and find people who share their interests. React Native mobile app on a Node.js backend, structured so AI-based matching and recommendations can plug in later.
 
----
+**Stack:** JavaScript · React Native · Node.js · REST APIs · Docker
 
-## 🛠️ Technical Skills
+### 🧾 [Recon](https://github.com/ZAINSIT/recon-agent) · [live demo](https://recon-agent-zainsit.streamlit.app/)
+A reconciliation engine that matches bank settlements to orders: exact matching → fuzzy matching → an LLM that can only *propose*, while a deterministic validator decides. The validator rejected 48% of the model's proposals. **99% precision / 85% recall** on a held-out split committed before tuning. [Write-up →](https://zainsit.github.io/blog/the-model-proposes-the-validator-disposes/)
 
-### Programming Languages
+**Stack:** Python · LLMs · Streamlit · evaluation harness
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C Sharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=database&logoColor=white)
+### 📄 [Resume ↔ JD Matcher](https://github.com/ZAINSIT/resume-matcher)
+Compares a resume to a job description requirement by requirement and reports what's supported and where the gaps are. A deliberately simple TF-IDF baseline, with an evaluation log of every way it was wrong and a regression test for each fix. [Write-up →](https://zainsit.github.io/blog/my-resume-matcher-was-wrong/)
 
-### Backend and Development
+**Stack:** Python · scikit-learn · NLP
 
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+### 🚦 [AI Traffic Management Simulation](https://github.com/ZAINSIT/traffic-management)
+A traffic simulation that models vehicle behaviour, analyses traffic patterns and estimates congestion. Related to my survey paper on AI-based traffic simulation, published in **JETIR**.
 
-### AI and Data
-
-![Generative AI](https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-
-### Mobile Development
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+**Stack:** Python · Pygame · predictive modelling
 
 ---
 
 ## 💼 Experience
 
-### Generative AI Intern — MindMatrixED
+**Software Engineer, Inspired Technology** (current)
+Part of a small engineering team building production software across backend, frontend and AI.
 
-- Integrated Generative AI and LLM capabilities into Kotlin applications.
-- Supported intelligent application workflows and UI/UX-related automation.
-- Worked on feature development, testing, debugging, and documentation.
-- Collaborated with team members throughout the software development life cycle.
+**Generative AI Intern, MindMatrixED**
+Integrated LLM capabilities into Kotlin applications; feature development, testing, debugging and documentation.
 
-### FullStack Intern — Thaniya Technologies
+**Full-Stack Intern, Thaniya Technologies**
+Python, SQL and backend services; feature development, maintenance and troubleshooting.
 
-- Worked with Python, SQL, and backend services.
-- Assisted with application feature development and maintenance.
-- Troubleshot issues and collaborated with team members.
-- Followed structured development and testing practices.
+**Also:** led project teams for two years, where I learned that the best technical decision is usually not the first one you're sure of.
 
 ---
 
-## 🔨 Featured Projects
+## 🛠️ Tools I use
 
-### 🚦 AI Traffic Management Simulation
+**Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=database&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 
-A Python-based traffic simulation designed to represent vehicle behavior, analyze traffic patterns, estimate congestion, and explore ways to improve traffic flow.
+**Backend & web**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-**Technologies:** Python, Pygame, data-driven modeling, predictive modeling
-
-### 🤝 BUZZ — Student Social and Collaboration Platform
-
-A full-stack student-focused platform designed to help users connect based on interests and profiles. The project is structured to support future AI-powered matching and recommendation features.
-
-**Technologies:** JavaScript, Node.js, React Native, REST APIs, Docker
-
-### 💰 Employee Payslip Generator
-
-A payroll application that calculates salary, allowances, deductions, and net pay while generating printable employee payslips.
-
-**Technologies:** Python, SQL, HTML, backend services
-
-### ✅ Go To-Do List
-
-A lightweight command-line task-management application built with Go for adding, viewing, completing, and deleting tasks.
-
-**Technologies:** Go, command-line development, file handling
-
----
-
-## 📚 Currently Learning
-
-- Advanced Python and backend development.
-- Django and REST API architecture.
-- Generative AI application integration.
-- LLM workflows and AI agents.
-- PostgreSQL database design.
-- Cloud and DevOps tools.
-- MLflow, MLOps, and model deployment.
-- Advanced Android architecture and debugging.
+**AI & data**
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 ---
 
-## 🎯 My Development Focus
-
-I am focused on becoming a well-rounded software developer who can:
-
-- Design maintainable applications.
-- Build reliable backend services.
-- Integrate AI into real-world products.
-- Work confidently with databases and APIs.
-- Debug problems systematically.
-- Collaborate effectively in development teams.
-- Deploy projects using modern development tools.
-
----
-
-## 📊 GitHub Statistics
+## 📊 GitHub stats
 
 <div align="center">
 
@@ -149,17 +87,14 @@ I am focused on becoming a well-rounded software developer who can:
 
 </div>
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=ZAINSIT&theme=tokyonight&hide_border=true" />
-
-</div>
-
 ---
 
-## 🤝 Let's Connect
+## 🤝 Let's connect
 
 <p align="left">
+  <a href="https://zainsit.github.io">
+    <img src="https://img.shields.io/badge/Blog-0F766E?style=for-the-badge&logo=astro&logoColor=white" />
+  </a>
   <a href="https://www.linkedin.com/in/mohammad-zain-250z250">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -168,10 +103,4 @@ I am focused on becoming a well-rounded software developer who can:
   </a>
 </p>
 
-I’m open to learning opportunities, internships, entry-level software roles, and collaborations involving Python, backend development, Android, and Generative AI.
-
----
-
-## ⚡ Fun Fact
-
-I enjoy breaking complex problems into smaller parts, building projects to understand concepts practically, and continuously improving my development workflow.
+Happy to talk about backend systems, putting LLMs into production safely, or anything I've written about.
