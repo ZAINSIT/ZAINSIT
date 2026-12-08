@@ -81,11 +81,19 @@ Python, SQL and backend services; feature development, maintenance and troublesh
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ZAINSIT&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="170" />
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZAINSIT&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" />
+
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" />
+
+<img src="https://streak-stats.demolab.com?user=ZAINSIT&theme=tokyonight&hide_border=true" />
 
 </div>
+
+<sub>Stats cards are rebuilt daily by a GitHub Action in this repo.</sub>
 
 ---
 
