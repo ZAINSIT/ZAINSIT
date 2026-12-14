@@ -25,10 +25,10 @@ Compares a resume to a job description requirement by requirement and reports wh
 
 **Stack:** Python · scikit-learn · NLP
 
-### 🚦 [AI Traffic Management Simulation](https://github.com/ZAINSIT/traffic-management)
-A traffic simulation that models vehicle behaviour, analyses traffic patterns and estimates congestion. Related to my survey paper on AI-based traffic simulation, published in **JETIR**.
+### 🚦 [Traffic Signal Control](https://github.com/ZAINSIT/traffic-management)
+Fixed timer vs a longest-queue rule vs Q-learning, on a reproducible benchmark. The benchmark showed my original Q-learning agent was **no better than random**. After fixing its state space and learning rate it beats fixed timing by **7–25%**, but a three-line rule still wins. Related undergraduate paper in **JETIR** (2025).
 
-**Stack:** Python · Pygame · predictive modelling
+**Stack:** Python · reinforcement learning · Pygame · benchmarking
 
 ---
 
