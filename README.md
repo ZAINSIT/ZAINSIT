@@ -26,7 +26,7 @@ Compares a resume to a job description requirement by requirement and reports wh
 **Stack:** Python · scikit-learn · NLP
 
 ### 🚦 [Traffic Signal Control](https://github.com/ZAINSIT/traffic-management)
-Fixed timer vs a longest-queue rule vs Q-learning, on a reproducible benchmark. The benchmark showed my original Q-learning agent was **no better than random**. After fixing its state space and learning rate it beats fixed timing by **7–25%**, but a three-line rule still wins. Related undergraduate paper in **JETIR** (2025).
+Fixed timer vs a longest-queue rule vs Q-learning, on a reproducible benchmark. The benchmark showed my original Q-learning agent was **no better than random**. After fixing its state space and learning rate it beats fixed timing by **7–25%**, but a three-line rule still wins. Related undergraduate paper in **JETIR** (2025). [Write-up →](https://zainsit.github.io/blog/my-q-learning-agent-was-no-better-than-random/)
 
 **Stack:** Python · reinforcement learning · Pygame · benchmarking
 
